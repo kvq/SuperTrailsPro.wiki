@@ -11,3 +11,8 @@
 
 * Open config.yml and your main language file (By default it's English.yml), add wing there as it made at Angel wings preset
 
+## HOW TO ADD PATTERNS
+* Create 15x15px image (png is recommended)
+* Paint something there or make gradient, it's time for imagination
+* Save file to 'wings/patterns' folder
+* Add your pattern to config and your language file. (It's already pattern preset there)
