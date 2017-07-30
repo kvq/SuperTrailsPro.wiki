@@ -1,9 +1,9 @@
 ## HOW TO PAINT WINGS
+![](http://i.imgur.com/B6yi320.png)
 
 ### Using Paint
 * Open template, it's located in 'wings' folder (template_.png) <br/>
 
-![](http://i.imgur.com/B6yi320.png)
 
 * Paint right wing only (Plugin will rotate it for left side)
 
