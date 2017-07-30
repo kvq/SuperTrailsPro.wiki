@@ -11,6 +11,15 @@
 
 * Open config.yml and your main language file (By default it's English.yml), add wing there as it made at Angel wings preset
 
+### Using Photoshop
+* Open template, it's located in 'wings' folder (template_.png) <br/>
+
+* Create new layer <br/>
+![](http://i.imgur.com/RRDajoG.png)
+
+* Change blending mode to 'hard light' <br/>
+![](http://i.imgur.com/gjOGTEO.png)
+
 ## HOW TO ADD PATTERNS
 * Create 15x15px image (png is recommended)
 * Paint something there or make gradient, it's time for imagination
