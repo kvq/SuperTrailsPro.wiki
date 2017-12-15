@@ -7,7 +7,7 @@
 
 * Paint right wing only (Plugin will rotate it for left side)
 
-* When your masterpiece is done, 'save as' save it to 'wings/models' folder
+* When your masterpiece is done, 'save as' save it to 'wings/models' folder (save in png!)
 
 * Open config.yml and your main language file (By default it's English.yml), add wing there as it made at Angel wings preset
 
@@ -22,7 +22,7 @@
 
 * Paint right wing only (Plugin will rotate it for left side)
 
-* When your masterpiece is done, 'save as' save it to 'wings/models' folder
+* When your masterpiece is done, 'save as' save it to 'wings/models' folder. (Compression should be set to none, use png format only!)
 
 * Open config.yml and your main language file (By default it's English.yml), add wing there as it made at Angel wings preset
 
