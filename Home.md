@@ -5,7 +5,7 @@
 * Open template image (/SuperTrailsPro/wings/template_.png)
 ![](https://i.imgur.com/Gp03Bcz.png)
 
-* Pain your wings. Don't forget to use only those 3 colors within 14x14* (there's mistake on image above) pixels area, plugin will ignore other shades and colors! You should paint only right wing
+* Pain your wings. Don't forget to use only those 3 colors within 14x14* (there's mistake on image above) pixels area, plugin will ignore other shades and colors! You should paint only right-side wing
 * Then you can directly save your wings into template image. In case you use 'Save as' select PNG format.
 ![](https://i.imgur.com/xRjEsPk.png)
 * Copy\Save your wing to next folder (/SuperTrailsPro/wings/models/)
