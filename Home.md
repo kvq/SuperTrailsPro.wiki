@@ -35,7 +35,10 @@ add wings name like that
 
 * When your masterpiece is done, 'save as' save it to 'wings/models' folder. (Compression should be set to none, use png format only!)
 
-* Open config.yml and your main language file (By default it's English.yml), add wing there as it made at Angel wings preset
+* Open config.yml and your main language file (By default it's English.yml), add wing there as it made at Angel wings preset<br/>
+
+* Done. 
+![](https://i.imgur.com/qHe5loD.png) ![](https://i.imgur.com/gXPNqcF.png) ![](https://i.imgur.com/L05nK6b.png)
 
 ## HOW TO ADD PATTERNS
 * Create 15x15px image (png is recommended)
