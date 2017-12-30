@@ -22,6 +22,9 @@ To fix this you need open your default language file (English.yml if you didn't 
 add wings name like that
 ![](https://i.imgur.com/Uk2Xcpl.png)
 
+* Done. 
+![](https://i.imgur.com/qHe5loD.png) ![](https://i.imgur.com/gXPNqcF.png) 
+
 ### Using Photoshop
 * Open template, it's located in 'wings' folder (template_.png) <br/>
 
@@ -37,8 +40,7 @@ add wings name like that
 
 * Open config.yml and your main language file (By default it's English.yml), add wing there as it made at Angel wings preset<br/>
 
-* Done. 
-![](https://i.imgur.com/qHe5loD.png) ![](https://i.imgur.com/gXPNqcF.png) ![](https://i.imgur.com/L05nK6b.png)
+
 
 ## HOW TO ADD PATTERNS
 * Create 15x15px image (png is recommended)
