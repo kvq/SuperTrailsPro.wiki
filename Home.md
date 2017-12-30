@@ -22,7 +22,7 @@ To fix this you need open your default language file (English.yml if you didn't 
 add wings name like that
 ![](https://i.imgur.com/Uk2Xcpl.png)
 
-* Done. 
+* Done. <br/>
 ![](https://i.imgur.com/qHe5loD.png) ![](https://i.imgur.com/gXPNqcF.png) 
 
 ### Using Photoshop
