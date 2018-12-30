@@ -5,8 +5,8 @@
 
 # Getting started
 ![](https://i.imgur.com/Ld9kR0T.png) <br/> <br/>
-Note: Every color is dedicated to color in gui when you select wings (Red - 1st; Green - 2nd; Blue - 3rd). Color doesnt affect patterns.
-Note: You should paint only ONE wing (Right wing), it will be cloned to left side by plugin automatically.
+Note: Every color is dedicated to color in gui when you select wings (Red - 1st; Green - 2nd; Blue - 3rd). Color doesnt affect patterns. <br/>
+Note: You should paint only ONE wing (Right wing), it will be cloned to left side by plugin automatically. <br/>
 
 # Making wings using Paint
 * Use palette tool to copy color <br/>
