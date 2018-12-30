@@ -28,7 +28,7 @@ Note: You should paint only ONE wing (Right wing), it will be cloned to left sid
 <br/> ![](https://camo.githubusercontent.com/eb9239dc6163e83c406879239402c96afd7444b6/687474703a2f2f692e696d6775722e636f6d2f525244616a6f472e706e67) ![](https://camo.githubusercontent.com/429192b1d31b2a406a5556a030e5472f35c09b2d/687474703a2f2f692e696d6775722e636f6d2f676a4f4754454f2e706e67)
 * To copy colors use this tool <br/>
 ![](https://i.imgur.com/41Iv6TR.png)
-* Paint your wings. USE PENCIL TOOL because brush paint with different shades (Example from Paint tutorial)
+* Paint your wings. USE PENCIL TOOL because brush tool is painting with different shades (Example from Paint tutorial)
 <br/> ![](https://i.imgur.com/CxFARMs.png)
 * Save file to '/SuperTrailsPro/wings/models/'. File type should be PNG, no compression should be applied.
 * You need 2 thing to do. 1. Add wings to config.yml; 2. Add wings to language file
