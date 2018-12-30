@@ -1,6 +1,6 @@
 # What do you need
 * Wings template (/SuperTrailsPro/wings/template_.png) 
-* Paint of Photoshop
+* MC Paint or Photoshop
 * Imagination
 
 # Getting started
