@@ -1,5 +1,4 @@
 All inventories loads from 'custominventories' folder <br/>
-View example file http://5.255.69.138:5050/Inventory.yml
 
 File Example: <br/>
 ![](https://i.imgur.com/v2Qpu8q.png)
