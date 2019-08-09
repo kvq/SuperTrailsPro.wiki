@@ -8,7 +8,7 @@
 Note: Every color is dedicated to color in gui when you select wings (Red - 1st; Green - 2nd; Blue - 3rd). Color doesnt affect patterns.<br/>
 Picture is outdated* . Other colors releated to specific particles (Yellow - Fire, Pink - Witch, Orange - Lava drop, Aqua - Crit), these particles appear on pattern wings as well<br/>
 Note: You should paint only ONE wing (Right wing), it will be cloned to left side by plugin automatically. <br/>
-
+Note 2: Make sure you're using exact colors from palette, other shades of colors won't be recognized by plugin. <br/>
 # Making wings using Paint
 * Use palette tool to copy color <br/>
 ![](https://i.imgur.com/2SVeaW3.png)
