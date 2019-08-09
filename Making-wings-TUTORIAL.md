@@ -1,5 +1,5 @@
 # What do you need
-* Wings template (New template https://imgur.com/3ylfohj)(Old template /SuperTrailsPro/wings/template_.png or https://i.imgur.com/BJqKoHg.png)
+* Wings template (New template https://imgur.com/3ylfohj )(Old template /SuperTrailsPro/wings/template_.png or https://i.imgur.com/BJqKoHg.png )
 * MC Paint or Photoshop
 * Imagination
 
