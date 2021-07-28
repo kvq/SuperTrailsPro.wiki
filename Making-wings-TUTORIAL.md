@@ -25,7 +25,7 @@ Note 2: Make sure you're using exact colors from palette, other shades of colors
 <br/> <br/> 
 # Making wings using Photoshop
 * Create new layer
-* Set layer blending mode to 'Hard light' (thats important cause in other modes photoshop changed layer color shades)
+* Set layer blending mode to 'Hard light' (thats important cause in other modes photoshop changes layer color shades)
 <br/> ![](https://camo.githubusercontent.com/eb9239dc6163e83c406879239402c96afd7444b6/687474703a2f2f692e696d6775722e636f6d2f525244616a6f472e706e67) ![](https://camo.githubusercontent.com/429192b1d31b2a406a5556a030e5472f35c09b2d/687474703a2f2f692e696d6775722e636f6d2f676a4f4754454f2e706e67)
 * To copy colors use this tool <br/>
 ![](https://i.imgur.com/41Iv6TR.png)
