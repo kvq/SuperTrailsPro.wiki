@@ -46,6 +46,6 @@ You can make wings even more beautiful by adding PostFX<br/>
 You can add PostFX to wings and patterns. Please note that FX can be combined<br/>
 List of FX available : DarkInline, BlackInline, WhiteInline, RainbowInline, Rainbow, Gold, InvertLines
 <br/>How to add: <br/>
-![](https://proxy.spigotmc.org/5e9e777b9c67fc1eecb8f99abbae0898e2543fe4?url=https%3A%2F%2Fi.imgur.com%2FOcmKyO7.png)
+![](https://i.imgur.com/OcmKyO7.png)
 <br/> <br/> Here's DarkInLine with Lava pattern preview <br/>
-![](https://proxy.spigotmc.org/45b32863c4ff112e65a730d60d8a450d6f49bd2b?url=https%3A%2F%2Fi.imgur.com%2FQLwSc4s.png)
+![](https://i.imgur.com/QLwSc4s.png)
